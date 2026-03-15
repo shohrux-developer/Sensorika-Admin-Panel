@@ -1,0 +1,350 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #f8f9fa;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #0a1a3f !important;
+    padding: 15px 0;
+}
+
+.navbar .container-fluid {
+    background-color: #0a1a3f !important;
+}
+
+.navbar-brand img {
+    height: 50px;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-weight: 500;
+}
+
+.navbar-nav .nav-link[href="front.html"],
+.navbar-nav .nav-link[href="python.html"],
+.navbar-nav .nav-link[href="ks.html"] {
+    color: #4da3ff !important;
+    font-weight: 600;
+}
+
+/* Header Section (rasmdagidek) */
+.page-header {
+    background: white;
+    padding: 40px 0;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 30px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-logo-placeholder {
+    width: 60px;
+    height: 60px;
+    background: #f0f0f0;
+    border: 2px dashed #999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+    font-size: 12px;
+    text-align: center;
+}
+
+.header-text h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #0a1a3f;
+    margin: 0;
+}
+
+.breadcrumb-custom {
+    color: #666;
+    font-size: 0.95rem;
+    margin-top: 5px;
+}
+
+.breadcrumb-custom a {
+    color: #0a1a3f;
+    text-decoration: none;
+}
+
+.breadcrumb-custom a:hover {
+    text-decoration: underline;
+}
+
+/* Student Cards - ESKI SCRIPT BILAN ISHLAYDI */
+.row {
+    margin: 0 -15px;
+}
+
+.col-5 {
+    flex: 0 0 auto;
+    width: 50%;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+/* Katta ekranlarda 2 ta card qatoriga */
+@media (min-width: 768px) {
+    .col-5 {
+        width: 50%;
+    }
+}
+
+@media (min-width: 992px) {
+    .col-5 {
+        width: 33.333%;
+    }
+}
+
+@media (min-width: 1200px) {
+    .col-5 {
+        width: 25%;
+    }
+}
+
+/* Card styling - script o'zgarmaydi, faqat CSS bilan dizayn */
+.card {
+    border: none !important;
+    border-radius: 15px !important;
+    overflow: hidden !important;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08) !important;
+    transition: transform 0.3s, box-shadow 0.3s !important;
+    margin-bottom: 25px !important;
+    height: 100% !important;
+    background: white !important;
+}
+
+.card:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15) !important;
+}
+
+.row.g-0 {
+    margin: 0 !important;
+}
+
+.col-md-4 {
+    padding: 0 !important;
+    overflow: hidden !important;
+    height: 200px !important;
+}
+
+.col-md-4 img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 15px 0 0 15px !important;
+}
+
+.col-md-8 {
+    padding: 15px !important;
+}
+
+.card-body {
+    padding: 0 !important;
+}
+
+.card-body p:first-child {
+    color: #4da3ff !important;
+    font-size: 0.85rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    font-weight: 600 !important;
+    margin-bottom: 5px !important;
+}
+
+.card-title {
+    font-size: 1.2rem !important;
+    font-weight: 700 !important;
+    color: #0a1a3f !important;
+    margin-bottom: 8px !important;
+    line-height: 1.4 !important;
+}
+
+.card-body p:nth-child(3) {
+    color: #666 !important;
+    font-size: 0.9rem !important;
+    margin-bottom: 10px !important;
+    padding-bottom: 10px !important;
+    border-bottom: 1px solid #eee !important;
+}
+
+.card-body p:last-child {
+    margin-bottom: 0 !important;
+}
+
+.card-body a {
+    color: #4da3ff !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    transition: color 0.3s !important;
+}
+
+.card-body a:hover {
+    color: #0a1a3f !important;
+}
+
+.card-body a::after {
+    content: " →";
+    opacity: 0;
+    transition: opacity 0.3s, margin-left 0.3s;
+}
+
+.card-body a:hover::after {
+    opacity: 1;
+    margin-left: 5px;
+}
+
+/* Single Page */
+.single-page {
+    padding: 50px 0;
+    min-height: 60vh;
+}
+
+.single-page .container {
+    max-width: 800px;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.single-page img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.single-page h1 {
+    font-size: 2rem;
+    color: #0a1a3f;
+    margin-bottom: 15px;
+}
+
+.single-page p {
+    font-size: 1.2rem;
+    color: #4da3ff;
+}
+
+/* Auth Page */
+.auth {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 400px;
+    margin: 50px auto;
+}
+
+.auth .form-floating {
+    margin-bottom: 15px;
+}
+
+.auth .form-control {
+    border-radius: 10px;
+    border: 2px solid #e0e0e0;
+    padding: 12px;
+}
+
+.auth .form-control:focus {
+    border-color: #4da3ff;
+    box-shadow: none;
+}
+
+.auth .btn-primary {
+    background: #0a1a3f;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 600;
+    width: 100%;
+}
+
+.auth .btn-primary:hover {
+    background: #4da3ff;
+}
+
+/* Footer */
+.footer {
+    background: #0a1a3f;
+    color: white;
+    padding: 60px 0 30px;
+    margin-top: 60px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.footer-box h2 {
+    color: #4da3ff;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.footer-box h3 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.footer-box p {
+    color: rgba(255,255,255,0.7);
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.footer-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-box ul li {
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.footer-box ul li:hover {
+    color: #4da3ff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .col-5 {
+        width: 100% !important;
+    }
+    
+    .col-md-4 {
+        height: 150px !important;
+    }
+    
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
